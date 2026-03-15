@@ -1,6 +1,6 @@
 # SecretChecklist
 
-A World of Warcraft addon that helps you track and check your progress on secret collectibles including mounts, pets, toys, achievements, and other hidden content.
+A World of Warcraft addon that helps you track and check your progress on secret collectibles including mounts, pets, toys, achievements, transmog, quests, housing items, and other hidden content.
 
 <img width="1173" height="762" alt="cKXD4krAlE" src="https://github.com/user-attachments/assets/b4e4940b-c1d0-471d-9665-241c9bd2bdd5" />
 <img width="1164" height="753" alt="gL11bkA9ow" src="https://github.com/user-attachments/assets/945a9665-e563-492b-aae6-76336934e65b" />
@@ -8,11 +8,18 @@ A World of Warcraft addon that helps you track and check your progress on secret
 
 ## Features
 
+- **Minimap Button**: Quick access with a draggable minimap button
+- **Collections Journal Tab**: Beautiful UI integrated into WoW's Collections interface
 - **Automated Checking**: Automatically checks your collection status for pre-defined secret collectibles
-- **Interactive UI**: Journal-style UI that displays all tracked secrets with greyed-out icons for missing items
+- **Advanced Filtering**: Filter by status (All/Collected/Missing) and type (Mounts, Pets, Toys, Achievements, Quests, Transmog, Housing)
+- **Bulk Filter Controls**: Select All / Deselect All buttons for quick filter management
+- **Visual Feedback**: Icons are colored when collected, greyed out when missing
+- **Progress Bar**: Track your completion percentage across all filters
+- **Guides Tab**: Detailed view of each secret with description, wowhead guide link, and an interactive 3D model viewer
+- **3D Model Viewer**: Previews mounts, pets, transmog worn on your character, housing items, and weapons in a live model scene
+- **Click-to-Navigate**: Click any icon in the Overview to jump directly to its Guides entry; Ctrl+Click inserts an item or achievement link into your active chat box
 - **Custom Lists**: Easily edit the list to track the secrets you want
-- **Progress Reports**: Generate reports showing what you've collected and what you're missing
-- **Export to Saved Variables**: Results are saved to disk for easy copying and sharing
+- **Pre-Configured**: Comes with 43 secrets ready to track
 
 ## Installation
 
@@ -20,95 +27,116 @@ A World of Warcraft addon that helps you track and check your progress on secret
 2. Extract the `SecretChecklist` folder to `World of Warcraft\_retail_\Interface\AddOns\`
 3. Restart World of Warcraft or reload your UI with `/reload`
 
-## Commands
+## How to Use
+
+**Click the minimap button** to open your secret checklist in the Collections Journal. The UI displays all tracked secrets with colored icons for collected items and greyed-out icons for items you're still missing.
+
+### Slash Commands
+
+Both `/secrets` and `/secretchecklist` work as aliases:
 
 | Command | Description |
 |---------|-------------|
-| `/secrets` | Prints collected/missing items for the configured list |
-| `/secrets verbose` | Includes short failure reasons (e.g., "not cached") |
-| `/secrets quiet` | Turns verbose mode off |
-| `/secrets where` | Shows where the report is saved on disk |
-| `/secrets wait` | Waits 2 seconds then runs (useful if journals are still loading) |
-| `/secrets ui` | Opens the journal-style UI list with visual indicators |
+| `/secrets` | Open the SecretChecklist window |
+| `/secrets options` | Open the SecretChecklist options |
+| `/secrets minimap` | Toggle minimap button visibility |
+
+- **Click an overview icon** to jump directly to that entry's full guide in the Guides tab
+- **Ctrl+Click an overview icon** to insert an item or achievement link into your active chat box
+
+### Using Filters
+
+- **Status Filter**: Click the "Status: All" dropdown to show only Collected or Missing items
+- **Type Filter**: Click the "Filter" button to select which types to display (Mounts, Pets, Toys, etc.)
+- **Quick Actions**: Use "Select All" or "Deselect All" to quickly manage type filters
+- **Progress Bar**: Shows your overall completion percentage regardless of active filters
 
 ## Tracked Secrets
 
-The addon comes pre-configured with 32+ secret collectibles including:
+The addon comes pre-configured with **43 secret collectibles**:
 
-### Mounts
+### Mounts (18)
 - Blanchy's Reins
-- Lucid Nightmare
+- Bound Shadehound
+- Crimson Tidestallion
+- Fathom Dweller (Kosumoth)
+- Felreaver Deathcycle (Voidfire Deathcycle)
+- Keys to Incognitro, the Indecipherable Felcycle
 - Long-Forgotten Hippogryph
+- Lucid Nightmare
+- Mimiron's Jumpjets
+- Nazjatar Blood Serpent
+- Nilganihmaht Control Ring
+- Otto
+- Pattie's Cap
 - Riddler's Mind-Worm
-- The Hivemind
 - Slime Serpent
-- And many more...
+- The Hivemind
+- Thrayir, Eyes of the Siren
+- Xy Trustee's Gearglider
 
-### Pets
+### Pets (12)
 - Baa'l's Darksign
+- Courage
+- Glimr's Cracked Egg
+- Gortham
+- Hungering Claw (Kosumoth)
 - Jenafur
+- Phoenix Wishwing
+- Sun Darter Hatchling
+- Terky
+- Tobias' Leash
 - Uuna
 - Wicker Pup
-- Phoenix Wishwing
 
-### Toys
-- Enlightened Hearthstone
-- Nilganihmaht Control Ring
+### Toys (6)
 - Black Dragon's Challenge Dummy
+- Cartel Transmorpher
+- Enlightened Hearthstone
+- Idol of Ohn'ahra
+- Torch of Pyrreth
+- Tricked-Out-Thinking Cap
 
-### Other
-- Achievements
-- Transmog items
-- Quest chains
+### Achievements (4)
+- Leaders of Scholomance (Necromantic Knowledge)
+- Mind-Seeker
+- Whodunnit?
+- You Conduit!
 
-## Customization
+### Transmog (1)
+- Waist of Time
 
-### Editing the Secret List
+### Quests (1)
+- Wan'be's Buried Goods
 
-Open `SecretChecklist.lua` and edit the `SC.entries` table. Each entry follows this format:
+### Housing (1)
+- Shu'halo Perspective Painting
 
-```lua
-{
-    name = "Display Name",
-    kind = "mount|pet|toy|achievement|quest|transmog",
-    itemID = 123456,        -- Optional: item ID
-    spellID = 123456,       -- Optional: spell ID
-    achievementID = 12345,  -- Optional: achievement ID
-    questID = 12345,        -- Optional: quest ID
-    speciesID = 1234,       -- Optional: pet species ID
-    mountID = 123,          -- Optional: mount ID
-    matchNames = { "Alt Name 1", "Alt Name 2" }  -- Optional: alternative names
-}
-```
+### Saving Your Preferences
 
-### Accessing Results
-
-1. Run `/secrets` in game
-2. Log out or exit WoW (this writes SavedVariables to disk)
-3. Open: `WTF\Account\<YourAccount>\SavedVariables\SecretChecklist.lua`
-4. Look for `SecretChecklistDB.lastReport.lines`
-
-## Troubleshooting
-
-### Items Showing as [?] or Uncached
-
-Some collection data needs to be loaded before the addon can check it:
-1. Open the relevant Collections tab (Toys/Mounts/Pets)
-2. Let it fully load
-3. Run `/secrets` again
-
-### Manual Entries
-
-Entries marked as "manual" cannot be auto-checked unless you add an achievement/quest/spell/item ID that maps to something trackable in the game's API.
-
-### Name Mismatches
-
-Some trackable items use different names in-game vs. in the Collections UI (e.g., "Blanchy's Reins" vs "Blanchy"). The addon includes name fallbacks to handle these cases.
+Your filter preferences and minimap button position are automatically saved to SavedVariables when you log out or exit WoW:
+- Filter settings (status and type selections)
+- Minimap button position and visibility
+- These settings persist across characters and sessions
 
 ## Version History
 
-- **0.3**: Current version with Collections UI tab support
-- Supports WoW Interface 12.0.0 and 12.0.1 (The War Within)
+- **1.6.1**: Added Secrets of Azeroth event entries: Tricked-Out-Thinking Cap, Torch of Pyrreth, Idol of Ohn'ahra (toys) and Whodunnit! (achievement); updated screenshots
+- **1.6.0**: Added ElvUI theme support with automatic detection and visual styling; enhanced scrollbar and divider polish; added About tab with addon credits, license info, and easter egg
+- **1.5.1**: Click overview icons to navigate to the Guides tab entry; Ctrl+Click to insert item/achievement link into chat; Wowhead button moved to bottom of detail pane; progress counts shown on both Overview and Guides tabs
+- **1.5.0**: Added Guides tab with wowhead guide links and interactive 3D model viewer (mounts, pets, transmog on player, housing items); fixed minimap button persistence; updated filter pill visual; new entries (Bound Shadehound, Felreaver Deathcycle, Keys to Incognitro, Mimiron's Jumpjets, Nazjatar Blood Serpent, Otto, Pattie's Cap, Thrayir Eyes of the Siren, Xy Trustee's Gearglider, Courage, Glimr's Cracked Egg, Sun Darter Hatchling, Terky, Tobias' Leash, Hungering Claw, Cartel Transmorpher, Leaders of Scholomance, Mind-Seeker, Wan'be's Buried Goods, Shu'halo Perspective Painting)
+- **1.2.1**: Added You Conduit! achievement (Midnight) and Gortham battle pet
+- **1.2.0**: Full localization system (11 languages supported), minimap button settings panel, performance optimizations, code quality audit
+- **1.1.0**: Added advanced filtering system (status + type filters), Select All/Deselect All buttons, simplified slash commands, code optimization (11% reduction)
+- **1.0.1**: Added status filter dropdown (All/Collected/Missing)
+- **1.0.0**: Initial public release with minimap button and Collections Journal UI
+- Supports WoW Interface 120000 and 120001 (Midnight)
+
+## Credits & References
+
+The transmog 3D model viewer logic (armor display on player character with slot zoom and camera handling) is based on the implementation from **[AppearanceTooltip](https://www.curseforge.com/wow/addons/appearancetooltip)** by [Kemayo](https://www.curseforge.com/members/kemayo/projects). Specifically, the `DressUpModel` + `TryOn` + `Dress()` pattern and `Model_ApplyUICamera` usage were adapted from that addon's source.
+
+All secrets featured in this addon were discovered by the community over at the **[Secret Finding Discord](https://discord.gg/wowsecrets)** — the home of WoW secret hunters. A huge thanks to everyone there for their incredible detective work.
 
 ## Code Quality
 
@@ -119,12 +147,17 @@ This addon was created with the assistance of GitHub Copilot and Claude AI. The 
 - **Modern API**: Uses current WoW APIs without deprecated functions
 - **Audited**: Code has been reviewed using Ketho's WoW API extension to ensure quality standards
 
-We maintain strict quality standards for this addon. Poorly optimized code or AI-generated spaghetti code that pollutes the global namespace will be removed to ensure a reliable and efficient user experience.
-
 ## Author
 
 Created by Calaglyn - Emerald Dream (EU)
 
 ## License
 
-MIT License - Feel free to use, modify, and distribute
+This addon is licensed under the **GNU General Public License v3.0 (GPL-3.0)**.
+
+You are free to use, modify, and distribute this addon, but any derivative work **must**:
+- Be released under the same GPL-3.0 license
+- Include prominent attribution crediting **SecretChecklist by Calaglyn** as the original work
+- Make the source code available
+
+See the [LICENSE](LICENSE) file for full details.
