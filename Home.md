@@ -2,6 +2,7 @@
 
 A World of Warcraft addon that helps you track and check your progress on secret collectibles including mounts, pets, toys, achievements, transmog, quests, housing items, and other hidden content.
 
+<img width="1027" height="872" alt="8V1JVXH890" src="https://github.com/user-attachments/assets/0e4816ff-dc58-49b1-b6cd-cb6c78c6d834" />
 <img width="1019" height="758" alt="GND2rbscr2" src="https://github.com/user-attachments/assets/42754d61-cd18-4cd7-93d4-fd363a2b8392" />
 <img width="1046" height="768" alt="MgE2HdeMjQ" src="https://github.com/user-attachments/assets/ff33f1a2-bf90-4fe9-a735-6b821db7e334" />
 <img width="1001" height="757" alt="NDenTyXHdt" src="https://github.com/user-attachments/assets/f62a07ea-d915-4875-ae49-5d7440877620" />
