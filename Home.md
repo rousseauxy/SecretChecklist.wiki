@@ -2,9 +2,12 @@
 
 A World of Warcraft addon that helps you track and check your progress on secret collectibles including mounts, pets, toys, achievements, transmog, quests, housing items, and other hidden content.
 
-<img width="1173" height="762" alt="cKXD4krAlE" src="https://github.com/user-attachments/assets/b4e4940b-c1d0-471d-9665-241c9bd2bdd5" />
-<img width="1164" height="753" alt="gL11bkA9ow" src="https://github.com/user-attachments/assets/945a9665-e563-492b-aae6-76336934e65b" />
-<img width="1042" height="783" alt="0PxHX4fTLx" src="https://github.com/user-attachments/assets/38035af6-5b34-47b6-966e-0f7895b3b885" />
+<img width="1019" height="758" alt="GND2rbscr2" src="https://github.com/user-attachments/assets/42754d61-cd18-4cd7-93d4-fd363a2b8392" />
+<img width="1046" height="768" alt="MgE2HdeMjQ" src="https://github.com/user-attachments/assets/ff33f1a2-bf90-4fe9-a735-6b821db7e334" />
+<img width="1001" height="757" alt="NDenTyXHdt" src="https://github.com/user-attachments/assets/f62a07ea-d915-4875-ae49-5d7440877620" />
+<img width="1046" height="781" alt="S79E3Od1F2" src="https://github.com/user-attachments/assets/e89b6bba-d70d-4533-8d6e-998843f7f4ea" />
+<img width="1009" height="761" alt="y9YumcHl76" src="https://github.com/user-attachments/assets/f963687f-d38b-4136-905a-b65dadd896e1" />
+
 
 ## Download
 
