@@ -6,20 +6,29 @@ A World of Warcraft addon that helps you track and check your progress on secret
 <img width="1164" height="753" alt="gL11bkA9ow" src="https://github.com/user-attachments/assets/945a9665-e563-492b-aae6-76336934e65b" />
 <img width="1042" height="783" alt="0PxHX4fTLx" src="https://github.com/user-attachments/assets/38035af6-5b34-47b6-966e-0f7895b3b885" />
 
+## Download
+
+- [CurseForge](https://www.curseforge.com/wow/addons/secretchecklist)
+- [Wago Addons](https://addons.wago.io/addons/secretchecklist)
+
 ## Features
 
 - **Minimap Button**: Quick access with a draggable minimap button
 - **Collections Journal Tab**: Beautiful UI integrated into WoW's Collections interface
 - **Automated Checking**: Automatically checks your collection status for pre-defined secret collectibles
-- **Advanced Filtering**: Filter by status (All/Collected/Missing) and type (Mounts, Pets, Toys, Achievements, Quests, Transmog, Housing)
-- **Bulk Filter Controls**: Select All / Deselect All buttons for quick filter management
+- **Advanced Filtering**: Filter by status (All/Collected/Missing) and type (Mounts, Pets, Toys, Achievements, Quests, Transmog, Housing, Mysteries)
+- **Bulk Filter Controls**: Select All / Deselect All buttons for quick filter management; menu stays open while selecting
 - **Visual Feedback**: Icons are colored when collected, greyed out when missing
 - **Progress Bar**: Track your completion percentage across all filters
 - **Guides Tab**: Detailed view of each secret with description, wowhead guide link, and an interactive 3D model viewer
+- **Progress Steps**: Step-by-step walkthrough per secret with click-to-waypoint support (via TomTom or built-in arrow)
 - **3D Model Viewer**: Previews mounts, pets, transmog worn on your character, housing items, and weapons in a live model scene
 - **Click-to-Navigate**: Click any icon in the Overview to jump directly to its Guides entry; Ctrl+Click inserts an item or achievement link into your active chat box
+- **Mystery Category**: Track community secrets still being investigated (e.g. active discoveries from the Secret Finding Discord)
 - **Custom Lists**: Easily edit the list to track the secrets you want
-- **Pre-Configured**: Comes with 43 secrets ready to track
+- **Pre-Configured**: Comes with 46 secrets ready to track
+- **Live Requirement Checks**: Step progress automatically checks renown level, faction reputation, and Mind-Seeker secret count from the game API — shown inline as e.g. `(5 / 8)` when not yet complete
+- **About Tab**: Always-visible About tab with addon credits and community links
 
 ## Installation
 
@@ -53,64 +62,7 @@ Both `/secrets` and `/secretchecklist` work as aliases:
 
 ## Tracked Secrets
 
-The addon comes pre-configured with **43 secret collectibles**:
-
-### Mounts (18)
-- Blanchy's Reins
-- Bound Shadehound
-- Crimson Tidestallion
-- Fathom Dweller (Kosumoth)
-- Felreaver Deathcycle (Voidfire Deathcycle)
-- Keys to Incognitro, the Indecipherable Felcycle
-- Long-Forgotten Hippogryph
-- Lucid Nightmare
-- Mimiron's Jumpjets
-- Nazjatar Blood Serpent
-- Nilganihmaht Control Ring
-- Otto
-- Pattie's Cap
-- Riddler's Mind-Worm
-- Slime Serpent
-- The Hivemind
-- Thrayir, Eyes of the Siren
-- Xy Trustee's Gearglider
-
-### Pets (12)
-- Baa'l's Darksign
-- Courage
-- Glimr's Cracked Egg
-- Gortham
-- Hungering Claw (Kosumoth)
-- Jenafur
-- Phoenix Wishwing
-- Sun Darter Hatchling
-- Terky
-- Tobias' Leash
-- Uuna
-- Wicker Pup
-
-### Toys (6)
-- Black Dragon's Challenge Dummy
-- Cartel Transmorpher
-- Enlightened Hearthstone
-- Idol of Ohn'ahra
-- Torch of Pyrreth
-- Tricked-Out-Thinking Cap
-
-### Achievements (4)
-- Leaders of Scholomance (Necromantic Knowledge)
-- Mind-Seeker
-- Whodunnit?
-- You Conduit!
-
-### Transmog (1)
-- Waist of Time
-
-### Quests (1)
-- Wan'be's Buried Goods
-
-### Housing (1)
-- Shu'halo Perspective Painting
+Comes pre-configured with **46 secret collectibles** across mounts, pets, toys, achievements, transmog, quests, housing, and mysteries — with more being added regularly.
 
 ### Saving Your Preferences
 
@@ -121,6 +73,11 @@ Your filter preferences and minimap button position are automatically saved to S
 
 ## Version History
 
+- **1.8.0**: Added live requirement checks for renown, faction reputation, and Mind-Seeker secret count — incomplete steps now display current progress inline (e.g. `(5 / 8)`); added step walkthroughs for all previously missing entries (Mimiron's Jumpjets, Pattie's Cap, Tobias' Leash, Starry-Eyed Goggles, Mind-Seeker); split Mind-Seeker secret-count requirement into its own dedicated step; About tab is now always visible (no longer a hidden easter egg); added `questID` and `repReq` to Bound Shadehound steps; updated cross-references and `requires`/`requiredFor` to arrays throughout; **note: some guide walkthroughs are still a work in progress and step data may not yet be complete or fully accurate for all entries**
+- **1.7.1**: Improved Guides tab UI polish — map-pin icon on waypoint button; consistent top margin when Info/Model tab bar is hidden; increased step/note font size to 12pt for readability without ElvUI; increased gap between description and progress steps header; removed duplicate filter logic; fixed quest name lookup using correct WoW API
+- **1.7.0**: Added Mystery category for community-investigated secrets; added interactive Progress Steps with click-to-waypoint in Guides tab; added step-by-step walkthroughs for Blanchy's Reins, Kosumoth (Fathom Dweller + Hungering Claw), Keys to Incognitro, and 12 Orb Mystery; added Starry-Eyed Goggles (toy) and Azeroth's Greatest Detective (achievement); fixed Hungering Claw pet speciesID; filter Deselect All now shows all entries instead of hiding them; type filter menu stays open while toggling; unknown/uninvestigated secrets now shown in grey (same as missing); model viewer hidden for entry types without a 3D model
+- **1.6.3**: Fixed overview icon clicks not working; fixed guides scroll position resetting on tab switch; added toast alert when a secret is newly collected
+- **1.6.2**: Fixed secret icons showing incorrect collected/missing state on first open; fixed Terky model on the About tab not rendering until switching tabs
 - **1.6.1**: Added Secrets of Azeroth event entries: Tricked-Out-Thinking Cap, Torch of Pyrreth, Idol of Ohn'ahra (toys) and Whodunnit! (achievement); updated screenshots
 - **1.6.0**: Added ElvUI theme support with automatic detection and visual styling; enhanced scrollbar and divider polish; added About tab with addon credits, license info, and easter egg
 - **1.5.1**: Click overview icons to navigate to the Guides tab entry; Ctrl+Click to insert item/achievement link into chat; Wowhead button moved to bottom of detail pane; progress counts shown on both Overview and Guides tabs
