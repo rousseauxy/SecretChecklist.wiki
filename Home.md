@@ -1,124 +1,89 @@
+<!-- Store-page copy for both CurseForge and Wago; both render Markdown.
+     Paste into the project description on each site.
+     Written to stay correct between releases: no version numbers, no
+     secret counts, no changelog. If you edit it, update both sites. -->
+
 # SecretChecklist
 
-A World of Warcraft addon that helps you track and check your progress on secret collectibles including mounts, pets, toys, achievements, transmog, quests, housing items, and other hidden content.
+WoW is full of secrets the game never tells you about. SecretChecklist helps you track and check your progress on secret collectibles including mounts, pets, toys, achievements, transmog, quests, housing items, and other hidden content — and knows what you've already collected the moment you log in.
 
-<img width="1027" height="872" alt="8V1JVXH890" src="https://github.com/user-attachments/assets/0e4816ff-dc58-49b1-b6cd-cb6c78c6d834" />
-<img width="1019" height="758" alt="GND2rbscr2" src="https://github.com/user-attachments/assets/42754d61-cd18-4cd7-93d4-fd363a2b8392" />
-<img width="1046" height="768" alt="MgE2HdeMjQ" src="https://github.com/user-attachments/assets/ff33f1a2-bf90-4fe9-a735-6b821db7e334" />
-<img width="1001" height="757" alt="NDenTyXHdt" src="https://github.com/user-attachments/assets/f62a07ea-d915-4875-ae49-5d7440877620" />
-<img width="1046" height="781" alt="S79E3Od1F2" src="https://github.com/user-attachments/assets/e89b6bba-d70d-4533-8d6e-998843f7f4ea" />
-<img width="1009" height="761" alt="y9YumcHl76" src="https://github.com/user-attachments/assets/f963687f-d38b-4136-905a-b65dadd896e1" />
+<img width="987" height="828" alt="guides-default" src="https://github.com/user-attachments/assets/e752b2e7-075d-41ef-b74a-14d1027a32e8" />
+
+<img width="1242" height="827" alt="overview-default" src="https://github.com/user-attachments/assets/8808e138-7a3d-4de9-ac0e-2846abf0217d" />
+
+<img width="1217" height="806" alt="overview-eui" src="https://github.com/user-attachments/assets/74a6cb6d-c402-470c-aabb-885791f35136" />
 
 
-## Download
+![Overview](https://github.com/user-attachments/assets/e752b2e7-075d-41ef-b74a-14d1027a32e8)
+![Guides](https://github.com/user-attachments/assets/8808e138-7a3d-4de9-ac0e-2846abf0217d)
+![EUI Skin](https://github.com/user-attachments/assets/74a6cb6d-c402-470c-aabb-885791f35136)
 
-- [CurseForge](https://www.curseforge.com/wow/addons/secretchecklist)
-- [Wago Addons](https://addons.wago.io/addons/secretchecklist)
+## What it does
 
-## Features
+**Shows you where you stand.** Every secret in one Collections-style window, coloured when you have it, greyed when you don't, with live counters for your overall progress and for the Mind-Seeker set.
 
-- **Minimap Button**: Quick access with a draggable minimap button
-- **Collections Journal Tab**: Beautiful UI integrated into WoW's Collections interface
-- **Automated Checking**: Automatically checks your collection status for pre-defined secret collectibles
-- **Advanced Filtering**: Filter by status (All/Collected/Missing) and type (Mounts, Pets, Toys, Achievements, Quests, Transmog, Housing, Mysteries)
-- **Bulk Filter Controls**: Select All / Deselect All buttons for quick filter management; menu stays open while selecting
-- **Visual Feedback**: Icons are colored when collected, greyed out when missing
-- **Progress Bar**: Track your completion percentage across all filters
-- **Guides Tab**: Detailed view of each secret with description, wowhead guide link, and an interactive 3D model viewer
-- **Progress Steps**: Step-by-step walkthrough per secret with click-to-waypoint support (via TomTom or built-in arrow)
-- **3D Model Viewer**: Previews mounts, pets, transmog worn on your character, housing items, and weapons in a live model scene
-- **Click-to-Navigate**: Click any icon in the Overview to jump directly to its Guides entry; Ctrl+Click inserts an item or achievement link into your active chat box
-- **Mystery Category**: Track community secrets still being investigated (e.g. active discoveries from the Secret Finding Discord)
-- **Custom Lists**: Easily edit the list to track the secrets you want
-- **Pre-Configured**: Comes with 46 secrets ready to track
-- **Live Requirement Checks**: Step progress automatically checks renown level, faction reputation, and Mind-Seeker secret count from the game API — shown inline as e.g. `(5 / 8)` when not yet complete
-- **About Tab**: Always-visible About tab with addon credits and community links
+**Walks you through the ones you're missing.** Every secret has a step-by-step guide, and steps tick themselves off as you go. Click a step with a location and it drops a map pin — using TomTom if you have it, Blizzard's own waypoints if you don't.
 
-## Installation
+**Finds anything fast.** Search by name, by zone, or by anything mentioned in the steps — "Kosumoth" and "Tazavesh" both work.
 
-1. Download the latest release or clone this repository
-2. Extract the `SecretChecklist` folder to `World of Warcraft\_retail_\Interface\AddOns\`
-3. Restart World of Warcraft or reload your UI with `/reload`
+**Shows you the reward** in 3D before you go after it: mounts, pets, housing decor, and appearances shown on your own character.
 
-## How to Use
+**Tells you when you get one**, with a toast the moment it registers.
 
-**Click the minimap button** to open your secret checklist in the Collections Journal. The UI displays all tracked secrets with colored icons for collected items and greyed-out icons for items you're still missing.
+**Tracks the mysteries too** — secrets the community is still working out, so you can follow along with what's known.
 
-### Slash Commands
+## How to use it
 
-Both `/secrets` and `/secretchecklist` work as aliases:
+Click the minimap button, or type `/secrets`.
 
-| Command | Description |
-|---------|-------------|
-| `/secrets` | Open the SecretChecklist window |
-| `/secrets options` | Open the SecretChecklist options |
-| `/secrets minimap` | Toggle minimap button visibility |
+| Command | What it does |
+|---|---|
+| `/secrets` | Open the window |
+| `/secrets options` | Open settings |
+| `/secrets minimap` | Show or hide the minimap button |
+| `/secrets help` | List every command |
 
-- **Click an overview icon** to jump directly to that entry's full guide in the Guides tab
-- **Ctrl+Click an overview icon** to insert an item or achievement link into your active chat box
+- **Click any icon** in the Overview to jump straight to its guide
+- **Shift+click** an icon to link the item or achievement into chat
+- **Filter** by status and by type — the menu stays open while you tick things
+- Your filters, window position, theme and minimap button are remembered between sessions and across characters
 
-### Using Filters
+## Beledar Orchestra helper
 
-- **Status Filter**: Click the "Status: All" dropdown to show only Collected or Missing items
-- **Type Filter**: Click the "Filter" button to select which types to display (Mounts, Pets, Toys, etc.)
-- **Quick Actions**: Use "Select All" or "Deselect All" to quickly manage type filters
-- **Progress Bar**: Shows your overall completion percentage regardless of active filters
+The Radiant Singer secret needs a 40-player raid performing a set sequence of emotes at the Divine Flame of Beledar in Hallowfall. SecretChecklist includes a player-side client for it, so **only the raid leader needs the [BeledarOrchestra](https://www.curseforge.com/wow/addons/beledarorchestra) addon** — everyone else can just have SecretChecklist.
 
-## Tracked Secrets
+- Target the Divine Flame and a compact popup appears with your raid slot and the emote you've been assigned for the current measure
+- The emote button performs it for you; the popup counts down when the leader starts a measure, and locks in once you've bowed
+- It follows your theme and remembers where you drag it
+- It disables itself automatically if you have BeledarOrchestra installed, so you never get two popups
 
-Comes pre-configured with **46 secret collectibles** across mounts, pets, toys, achievements, transmog, quests, housing, and mysteries — with more being added regularly.
+## Also
 
-### Saving Your Preferences
-
-Your filter preferences and minimap button position are automatically saved to SavedVariables when you log out or exit WoW:
-- Filter settings (status and type selections)
-- Minimap button position and visibility
-- These settings persist across characters and sessions
-
-## Version History
-
-- **1.8.0**: Added live requirement checks for renown, faction reputation, and Mind-Seeker secret count — incomplete steps now display current progress inline (e.g. `(5 / 8)`); added step walkthroughs for all previously missing entries (Mimiron's Jumpjets, Pattie's Cap, Tobias' Leash, Starry-Eyed Goggles, Mind-Seeker); split Mind-Seeker secret-count requirement into its own dedicated step; About tab is now always visible (no longer a hidden easter egg); added `questID` and `repReq` to Bound Shadehound steps; updated cross-references and `requires`/`requiredFor` to arrays throughout; **note: some guide walkthroughs are still a work in progress and step data may not yet be complete or fully accurate for all entries**
-- **1.7.1**: Improved Guides tab UI polish — map-pin icon on waypoint button; consistent top margin when Info/Model tab bar is hidden; increased step/note font size to 12pt for readability without ElvUI; increased gap between description and progress steps header; removed duplicate filter logic; fixed quest name lookup using correct WoW API
-- **1.7.0**: Added Mystery category for community-investigated secrets; added interactive Progress Steps with click-to-waypoint in Guides tab; added step-by-step walkthroughs for Blanchy's Reins, Kosumoth (Fathom Dweller + Hungering Claw), Keys to Incognitro, and 12 Orb Mystery; added Starry-Eyed Goggles (toy) and Azeroth's Greatest Detective (achievement); fixed Hungering Claw pet speciesID; filter Deselect All now shows all entries instead of hiding them; type filter menu stays open while toggling; unknown/uninvestigated secrets now shown in grey (same as missing); model viewer hidden for entry types without a 3D model
-- **1.6.3**: Fixed overview icon clicks not working; fixed guides scroll position resetting on tab switch; added toast alert when a secret is newly collected
-- **1.6.2**: Fixed secret icons showing incorrect collected/missing state on first open; fixed Terky model on the About tab not rendering until switching tabs
-- **1.6.1**: Added Secrets of Azeroth event entries: Tricked-Out-Thinking Cap, Torch of Pyrreth, Idol of Ohn'ahra (toys) and Whodunnit! (achievement); updated screenshots
-- **1.6.0**: Added ElvUI theme support with automatic detection and visual styling; enhanced scrollbar and divider polish; added About tab with addon credits, license info, and easter egg
-- **1.5.1**: Click overview icons to navigate to the Guides tab entry; Ctrl+Click to insert item/achievement link into chat; Wowhead button moved to bottom of detail pane; progress counts shown on both Overview and Guides tabs
-- **1.5.0**: Added Guides tab with wowhead guide links and interactive 3D model viewer (mounts, pets, transmog on player, housing items); fixed minimap button persistence; updated filter pill visual; new entries (Bound Shadehound, Felreaver Deathcycle, Keys to Incognitro, Mimiron's Jumpjets, Nazjatar Blood Serpent, Otto, Pattie's Cap, Thrayir Eyes of the Siren, Xy Trustee's Gearglider, Courage, Glimr's Cracked Egg, Sun Darter Hatchling, Terky, Tobias' Leash, Hungering Claw, Cartel Transmorpher, Leaders of Scholomance, Mind-Seeker, Wan'be's Buried Goods, Shu'halo Perspective Painting)
-- **1.2.1**: Added You Conduit! achievement (Midnight) and Gortham battle pet
-- **1.2.0**: Full localization system (11 languages supported), minimap button settings panel, performance optimizations, code quality audit
-- **1.1.0**: Added advanced filtering system (status + type filters), Select All/Deselect All buttons, simplified slash commands, code optimization (11% reduction)
-- **1.0.1**: Added status filter dropdown (All/Collected/Missing)
-- **1.0.0**: Initial public release with minimap button and Collections Journal UI
-- Supports WoW Interface 120000 and 120001 (Midnight)
+- Matches your UI: Default, ElvUI or EllesmereUI, following your accent colour, window style and font
+- Collected and missing use a checkmark and a cross, not colour alone
+- Available in multiple languages — is yours missing or incomplete? [Help translate it](https://github.com/rousseauxy/SecretChecklist#translating); a partial translation is genuinely useful, anything unfinished just falls back to English
 
 ## Credits & References
 
-The transmog 3D model viewer logic (armor display on player character with slot zoom and camera handling) is based on the implementation from **[AppearanceTooltip](https://www.curseforge.com/wow/addons/appearancetooltip)** by [Kemayo](https://www.curseforge.com/members/kemayo/projects). Specifically, the `DressUpModel` + `TryOn` + `Dress()` pattern and `Model_ApplyUICamera` usage were adapted from that addon's source.
+The Beledar Orchestra helper speaks the addon message protocol defined by **[BeledarOrchestra](https://www.curseforge.com/wow/addons/beledarorchestra)** by Samsbase, so a raid leader running that addon drives SecretChecklist users automatically. The measure data it ships with comes from the same community effort.
 
 All secrets featured in this addon were discovered by the community over at the **[Secret Finding Discord](https://discord.gg/wowsecrets)** — the home of WoW secret hunters. A huge thanks to everyone there for their incredible detective work.
 
-## Code Quality
+The transmog 3D model viewer logic (armor display on your character with slot zoom and camera handling) is based on the implementation from **[AppearanceTooltip](https://www.curseforge.com/wow/addons/appearancetooltip)** by Kemayo.
 
-This addon was created with the assistance of GitHub Copilot and Claude AI. The code is:
+## Code quality
 
-- **Clean and Performant**: Optimized for minimal overhead and fast execution
-- **Global Namespace Safe**: Free of unnecessary global variables that pollute the WoW environment
-- **Modern API**: Uses current WoW APIs without deprecated functions
-- **Audited**: Code has been reviewed using Ketho's WoW API extension to ensure quality standards
+This addon was created with the assistance of Claude AI. The code is:
+
+- **Clean and performant** — optimised for minimal overhead and fast execution
+- **Global namespace safe** — free of unnecessary globals that pollute the WoW environment
+- **Modern API** — uses current WoW APIs, no deprecated functions
+- **Continuously checked** — every push runs luacheck and a packager dry-run in CI
 
 ## Author
 
-Created by Calaglyn - Emerald Dream (EU)
+Created by Calaglyn — Emerald Dream (EU).
 
-## License
+Bugs, suggestions and source: [github.com/rousseauxy/SecretChecklist](https://github.com/rousseauxy/SecretChecklist)
 
-This addon is licensed under the **GNU General Public License v3.0 (GPL-3.0)**.
-
-You are free to use, modify, and distribute this addon, but any derivative work **must**:
-- Be released under the same GPL-3.0 license
-- Include prominent attribution crediting **SecretChecklist by Calaglyn** as the original work
-- Make the source code available
-
-See the [LICENSE](LICENSE) file for full details.
+Licensed under **GPL-3.0**. You're free to use, modify and distribute it, but derivative work must stay GPL-3.0, credit **SecretChecklist by Calaglyn**, and make its source available.
